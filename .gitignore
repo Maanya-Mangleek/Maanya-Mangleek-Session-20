@@ -1,0 +1,74 @@
+# Instructor-provided files & development record (keep out of Git)
+PROBLEM_STATEMENT.md
+MANDATORY_PROJECT_REQUIREMENTS.md
+NOTE.md
+NOTE*.md
+*NOTE*.md
+NOTE.md.*
+
+# Instance files and input datasets
+*.vrp
+*.csv
+*.txt
+!requirements.txt
+data/
+datasets/
+instances/
+test_data/
+test-data/
+tests/data/
+tests/test-data/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary, solver output, benchmark routes, and log files
+*.log
+*.tmp
+*.temp
+*.out
+*.sol
+output/
+outputs/
+results/
+logs/
+tmp/
+temp/
+benchmarks/
+benchmark_outputs/
+*routes*.json
+*route_output*
+
+# Screenshots, reports, and PDFs
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+screenshots/
+reports/
+
+# Credentials, secrets, and environment files
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets.*
+.streamlit/secrets.toml
+
+# Keep Streamlit app configuration trackable
+!.streamlit/config.toml
